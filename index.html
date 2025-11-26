@@ -6,13 +6,14 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <title>Future Fullstack</title>
   </head>
-  <body>
+  <body class="text-lg font-normal text-slate-600">
     <div class="container mx-auto">
       <header>
-        <section class="h-screen grid grid-cols-2">
+        <section
+          class="h-screen grid grid-cols-2 justify-items-center items-center">
           <div>
-            <img class="w-48" src="imgs/logo.jpg" alt="logo" />
-            <h1>
+            <img class="w-24" src="imgs/logo.jpg" alt="logo" />
+            <h1 class="text-4xl font-bold text-slate-800 tracking-tight">
               Become a fullstack developer with the world's best online bootcamp
             </h1>
             <p>
@@ -20,9 +21,21 @@
               Exercitationem, cum!
             </p>
 
-            <ul>
-              <li><a href="#">Get Started</a></li>
-              <li><a href="#">Learn More</a></li>
+            <ul class="flex gap-6">
+              <li>
+                <a
+                  class="bg-sky-500 hover:bg-sky-700 text-white px-8 py-4 rounded-md inline-block"
+                  href="#"
+                  >Get Started</a
+                >
+              </li>
+              <li>
+                <a
+                  class="bg-slate-400 hover:bg-slate-500 text-white px-8 py-4 rounded-md inline-block"
+                  href="#"
+                  >Learn More</a
+                >
+              </li>
             </ul>
           </div>
 
